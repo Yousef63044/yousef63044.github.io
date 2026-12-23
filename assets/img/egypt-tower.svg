@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" role="img" aria-label="Egypt Tower cover: pyramids and desert dunes under a warm sky, with the title A country in six cities">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7EAD4"/><stop offset=".6" stop-color="#EFD6AF"/><stop offset="1" stop-color="#E7BE92"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCA872"/><stop offset="1" stop-color="#C68B55"/>
+    </linearGradient>
+    <linearGradient id="sand2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CB9159"/><stop offset="1" stop-color="#AC6E3E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="900" fill="url(#sky)"/>
+  <circle cx="500" cy="300" r="132" fill="#E07A3F" opacity=".14"/>
+  <circle cx="500" cy="300" r="96" fill="#E07A3F" opacity=".85"/>
+  <g fill="#9A6238" opacity=".5">
+    <path d="M250 600 L370 430 L490 600 Z"/>
+    <path d="M370 430 L370 600 L490 600 Z" opacity=".72"/>
+    <path d="M500 600 L585 495 L670 600 Z"/>
+  </g>
+  <path d="M0 640 C170 600 300 668 470 642 C640 616 760 672 900 640 C950 629 980 636 1000 642 L1000 900 L0 900 Z" fill="url(#sand)"/>
+  <path d="M0 740 C200 706 330 764 520 736 C710 708 850 762 1000 730 L1000 900 L0 900 Z" fill="url(#sand2)"/>
+  <g font-family="Georgia,serif" fill="#3E2415" text-anchor="middle">
+    <text x="500" y="150" font-size="24" letter-spacing="9" opacity=".62">EGYPT TOWER</text>
+    <text x="500" y="712" font-size="60" letter-spacing=".5">A country in six</text>
+    <text x="500" y="782" font-size="60" font-style="italic">cities</text>
+  </g>
+  <g fill="#3E2415" opacity=".45">
+    <rect x="96" y="806" width="5" height="40"/><rect x="122" y="806" width="5" height="40"/>
+    <rect x="872" y="812" width="5" height="34"/><rect x="898" y="812" width="5" height="34"/>
+  </g>
+</svg>
