@@ -11,9 +11,14 @@
   if (year) year.textContent = new Date().getFullYear();
 
   var items = document.querySelectorAll('[data-reveal]');
+  var revealAll = function () {
+    items.forEach(function (el) { el.classList.add('in'); });
+  };
+  // failsafe: nothing may stay invisible for long, whatever happens to the observer
+  setTimeout(revealAll, 2500);
   if (!('IntersectionObserver' in window) ||
       window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    items.forEach(function (el) { el.classList.add('in'); });
+    revealAll();
     return;
   }
   var io = new IntersectionObserver(function (entries) {
